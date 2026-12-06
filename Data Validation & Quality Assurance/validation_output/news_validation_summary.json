@@ -1,0 +1,18 @@
+{
+  "input_rows": 59999,
+  "input_columns": 13,
+  "total_issues": 127,
+  "affected_rows": 127,
+  "issues_by_severity": {
+    "WARNING": 127
+  },
+  "issues_by_rule": {
+    "TEXT_001": 100,
+    "TEXT_003": 27
+  },
+  "dispositions": {
+    "accept": 59872,
+    "warning": 127,
+    "quarantine": 0
+  }
+}

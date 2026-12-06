@@ -1,0 +1,141 @@
+{
+  "config": {
+    "DATA_PATH": "/content/drive/MyDrive/Model/core_dataset.csv",
+    "OUTPUT_DIR": "/content/drive/MyDrive/Model/roberta_news_classifier",
+    "TITLE_COL": "title",
+    "DESCRIPTION_COL": "description",
+    "SUMMARY_COL": "summary",
+    "TARGET_COL": "category",
+    "SAMPLE_SIZE": null,
+    "VAL_SIZE": 0.1,
+    "TEST_SIZE": 0.1,
+    "SEED": 42,
+    "MODEL_NAME": "roberta-base",
+    "MAX_LEN": 384,
+    "EPOCHS": 5,
+    "BATCH_SIZE": 16,
+    "GRAD_ACCUM_STEPS": 2,
+    "EVAL_BATCH_SIZE": 64,
+    "NUM_WORKERS": 2,
+    "FP16": true,
+    "LEARNING_RATE": 2e-05,
+    "WEIGHT_DECAY": 0.05,
+    "ADAM_EPS": 1e-08,
+    "WARMUP_RATIO": 0.1,
+    "MAX_GRAD_NORM": 1.0,
+    "LABEL_SMOOTHING": 0.1,
+    "USE_CLASS_WEIGHTS": false,
+    "HIDDEN_DROPOUT": 0.1,
+    "ATTENTION_DROPOUT": 0.1,
+    "CLASSIFIER_DROPOUT": 0.2,
+    "LLRD_DECAY": 0.9,
+    "EARLY_STOP_METRIC": "val_loss",
+    "PATIENCE": 2,
+    "MIN_DELTA": 0.0005,
+    "DATA_DIR": "/content/drive/MyDrive/Model/roberta_news_classifier/data",
+    "CKPT_PATH": "/content/drive/MyDrive/Model/roberta_news_classifier/last_checkpoint.pt",
+    "BEST_MODEL_PATH": "/content/drive/MyDrive/Model/roberta_news_classifier/best_model.pt",
+    "REPORT_TXT": "/content/drive/MyDrive/Model/roberta_news_classifier/report.txt",
+    "REPORT_JSON": "/content/drive/MyDrive/Model/roberta_news_classifier/report.json",
+    "HISTORY_CSV": "/content/drive/MyDrive/Model/roberta_news_classifier/training_history.csv",
+    "CM_CSV": "/content/drive/MyDrive/Model/roberta_news_classifier/confusion_matrix.csv",
+    "CM_PNG": "/content/drive/MyDrive/Model/roberta_news_classifier/confusion_matrix.png",
+    "ROC_PNG": "/content/drive/MyDrive/Model/roberta_news_classifier/roc_curve.png",
+    "LABEL_MAP_PATH": "/content/drive/MyDrive/Model/roberta_news_classifier/label_map.json"
+  },
+  "best_epoch": 2,
+  "best_val_macro_f1": 0.9719460912671111,
+  "train_accuracy": 0.9848839151494906,
+  "test_accuracy": 0.970440881763527,
+  "test_macro": {
+    "precision": 0.9705380504090086,
+    "recall": 0.9714898397757195,
+    "f1": 0.9708684313725056
+  },
+  "test_weighted": {
+    "precision": 0.9707019571597276,
+    "recall": 0.970440881763527,
+    "f1": 0.9704256157213925
+  },
+  "train_auc": 0.9995222550489843,
+  "test_auc": 0.9986622647195218,
+  "per_class_auc": {
+    "Health": 0.9987893373662742,
+    "Politics": 0.9989079654028632,
+    "Sport": 0.9993537360817515,
+    "Technology": 0.9975980200271988
+  },
+  "test_log_loss": 0.13688262562790696,
+  "test_ece": 0.05498098934401492,
+  "per_class": {
+    "Health": {
+      "precision": 0.9502762430939227,
+      "recall": 0.9863799283154122,
+      "f1-score": 0.9679915582131551,
+      "support": 1395.0
+    },
+    "Politics": {
+      "precision": 0.9694894146948941,
+      "recall": 0.9725171767645222,
+      "f1-score": 0.971000935453695,
+      "support": 1601.0
+    },
+    "Sport": {
+      "precision": 0.9842342342342343,
+      "recall": 0.9790888722927558,
+      "f1-score": 0.9816548109322352,
+      "support": 1339.0
+    },
+    "Technology": {
+      "precision": 0.9781523096129837,
+      "recall": 0.9479733817301875,
+      "f1-score": 0.9628264208909371,
+      "support": 1653.0
+    },
+    "accuracy": 0.970440881763527,
+    "macro avg": {
+      "precision": 0.9705380504090086,
+      "recall": 0.9714898397757195,
+      "f1-score": 0.9708684313725056,
+      "support": 5988.0
+    },
+    "weighted avg": {
+      "precision": 0.9707019571597276,
+      "recall": 0.970440881763527,
+      "f1-score": 0.9704256157213925,
+      "support": 5988.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      1376,
+      9,
+      1,
+      9
+    ],
+    [
+      30,
+      1557,
+      4,
+      10
+    ],
+    [
+      1,
+      11,
+      1311,
+      16
+    ],
+    [
+      41,
+      29,
+      16,
+      1567
+    ]
+  ],
+  "classes": [
+    "Health",
+    "Politics",
+    "Sport",
+    "Technology"
+  ]
+}

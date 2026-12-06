@@ -1,0 +1,36 @@
+RoBERTa News Category Classifier - Report
+============================================================
+Model: roberta-base | max_len: 384 | epochs run: 4/5
+Best epoch: 2 | Best val macro F1: 0.9719
+Train/Val/Test sizes: 47896/5987/5988
+
+Training Accuracy : 0.9849
+Testing  Accuracy : 0.9704
+
+Test Precision/Recall/F1 (macro)   : 0.9705 / 0.9715 / 0.9709
+Test Precision/Recall/F1 (weighted): 0.9707 / 0.9704 / 0.9704
+Train AUC (macro): 0.9995 | Test AUC (macro): 0.9987
+Test Log Loss: 0.1369 | Test ECE: 0.0550
+  AUC Health      : 0.9988
+  AUC Politics    : 0.9989
+  AUC Sport       : 0.9994
+  AUC Technology  : 0.9976
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Health     0.9503    0.9864    0.9680      1395
+    Politics     0.9695    0.9725    0.9710      1601
+       Sport     0.9842    0.9791    0.9817      1339
+  Technology     0.9782    0.9480    0.9628      1653
+
+    accuracy                         0.9704      5988
+   macro avg     0.9705    0.9715    0.9709      5988
+weighted avg     0.9707    0.9704    0.9704      5988
+
+Confusion Matrix:
+                 pred_Health  pred_Politics  pred_Sport  pred_Technology
+true_Health             1376              9           1                9
+true_Politics             30           1557           4               10
+true_Sport                 1             11        1311               16
+true_Technology           41             29          16             1567

@@ -1,0 +1,71 @@
+{
+  "model": "sshleifer/distilbart-cnn-12-6",
+  "chunk_tokens": 850,
+  "num_beams": 2,
+  "rows_total": 59873,
+  "rows_with_content": 59873,
+  "rows_summarized": 59873,
+  "rows_missing_summary": 0,
+  "rows_empty_content": 0,
+  "coverage_percent": 100.0,
+  "summary_method_counts": {
+    "model": 56305,
+    "model_retry1": 2213,
+    "model_accepted": 841,
+    "model_retry2": 469,
+    "fallback_lead": 45
+  },
+  "valid_3_to_4_sentences_percent_all": 98.6,
+  "valid_3_to_4_sentences_percent_model_rows": 98.59,
+  "summary_words": {
+    "mean": 56.8,
+    "median": 57.0,
+    "min": 12,
+    "max": 143
+  },
+  "summary_sentences": {
+    "mean": 3.5,
+    "median": 4.0,
+    "min": 1,
+    "max": 4
+  },
+  "content_words": {
+    "mean": 924.0,
+    "median": 697.0,
+    "min": 80,
+    "max": 39809
+  },
+  "compression_ratio_model_rows": {
+    "mean": 0.126,
+    "median": 0.079
+  },
+  "avg_copied_sentence_share_percent": 3.0,
+  "articles_by_length_group": {
+    "under 80 words (used as is)": 0,
+    "80-650 words (about 1 chunk)": 27919,
+    "650-1300 words (about 2 chunks)": 20216,
+    "over 1300 words (3+ chunks)": 11738
+  },
+  "samples": [
+    {
+      "content_preview": "Just dropped · Trial Balloon · Ep. 196 A new episode of Trial Balloon just dropped for Political Wire members. Log in or become a member October 27, 2026 · 10:51 am ET · Leave a Comment \"You know, there are other ways to make a living.\" — President T...",
+      "summary": "Trial Balloon just dropped for Political Wire members . \"There are other ways to make a living,\" President Trump said to former White House press secretary Katie Zacharia . Political Wire is reader-supported by advertising-free reading, member posts and new features . Taegan Goddard is the founder of Political Wire -- which has been one of the nation's most influential political news sites ."
+    },
+    {
+      "content_preview": "We're just hours away now from Apple unveiling the latest MacBook Pro with OLED and touchscreen. We're expecting the display to replace the notch with a Dynamic Island, and a leaker has now found elements in macOS 27 that appear to confirm this. We'r...",
+      "summary": "Leaker PDFu discovered the assets in a new MenuBarAgent . They shared five examples of visual assets for the Dynamic Island . The Dynamic Island was first reported to be coming to the next-gen MacBook Pro in February . We're also expecting the same droplet-like design for Siri AI ."
+    },
+    {
+      "content_preview": "Taxpayers will pay plenty over the years for Trump's massive ballroom, experts say Costs to maintain and operate structure will likely need congressional appropriations Heavy equipment demolishes a portion of the White House East Wing on Oct. 21 in p...",
+      "summary": "Trump asserts the $300 million project for a 90,000-square-foot structure with \"glass walls\" will be \"entirely privately funded\" The National Trust for Historic Preservation says it is \"deeply concerned\" that the massing and height of the proposed new construction will overwhelm the White House itself . The ballroom project is a \"permanent renovation that will enhance the White house for all future presidents\" Once the space is erected and fully operational, its upkeep and staffing would become a part of congressional appropriations ."
+    },
+    {
+      "content_preview": "Chris Olave is dealing with a back injury for Week 14. We break down what it means for fantasy football decisions. The 2-10 New Orleans Saints travel to Tampa Bay to take on the 7-5 Buccaneers as 8.5-point underdogs on Sunday. They won't have startin...",
+      "summary": "New Orleans Saints WR1 Chris Olave is questionable with a back injury for Week 14 . Olave caught 47 yards and a touchdown in last week's game against the Buccaneers . The Saints beat the Buccaneers last week, but are 8.5-point underdogs in Tampa Bay . The 2-10 Saints travel to Tampa Bay to face the 7-5 Buccaneers as an 8-5 point underdogs ."
+    },
+    {
+      "content_preview": "Planning on gobbling a few extra treats this holiday season? Soon, your cell phone may be able to help you maintain your exercise routine and keep the pounds off over winter months, without your having to lift a finger to keep track. Researchers at t...",
+      "summary": "University of Washington and Intel develop cell phone applications to automatically track workouts . UbiFit and UbiGreen use an external sensing device to sense movement . The programs display motivational pictures on the phone's background screen that change the more the user works out . The project could be released to the public within the next year or two ."
+    }
+  ]
+}

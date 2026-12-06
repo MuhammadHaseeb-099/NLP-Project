@@ -1,0 +1,641 @@
+{
+  "run": {
+    "started_at": "2026-12-05T08:37:39+00:00",
+    "finished_at": "2026-12-05T09:23:01+00:00",
+    "duration_seconds": 2722.1,
+    "duration": "00:45:22",
+    "interrupted": false,
+    "resumed_articles": 0,
+    "max_workers": 24,
+    "expected_success_rate": 0.7,
+    "total_articles": 8000
+  },
+  "discovery": {
+    "technology": {
+      "target": 2000,
+      "sources": {
+        "Ars Technica": {
+          "multi_category": true,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 1,
+          "rss_feeds_detail": [
+            {
+              "url": "https://feeds.arstechnica.com/arstechnica/index",
+              "ok": true,
+              "items": 20,
+              "accepted": 10,
+              "error": ""
+            }
+          ],
+          "sitemap_roots": [
+            "https://arstechnica.com/sitemap.xml"
+          ],
+          "sitemap_files_fetched": 0,
+          "sitemap_files_failed": 1,
+          "sitemap_errors": [
+            "https://arstechnica.com/sitemap.xml -> http_405"
+          ],
+          "urls_from_rss": 10,
+          "sitemap_urls_seen": 0,
+          "sitemap_urls_matched_filters": 0,
+          "candidate_urls_unique": 10,
+          "used_robots_fallback": false,
+          "planned_articles": 7
+        },
+        "Tom's Hardware": {
+          "multi_category": false,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 1,
+          "rss_feeds_detail": [
+            {
+              "url": "https://www.tomshardware.com/feeds/all",
+              "ok": true,
+              "items": 50,
+              "accepted": 49,
+              "error": ""
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.tomshardware.com/sitemap.xml"
+          ],
+          "sitemap_files_fetched": 25,
+          "sitemap_files_failed": 0,
+          "sitemap_errors": [],
+          "urls_from_rss": 49,
+          "sitemap_urls_seen": 12877,
+          "sitemap_urls_matched_filters": 8728,
+          "candidate_urls_unique": 8699,
+          "used_robots_fallback": false,
+          "planned_articles": 1944
+        },
+        "Android Authority": {
+          "multi_category": false,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 1,
+          "rss_feeds_detail": [
+            {
+              "url": "https://www.androidauthority.com/feed/",
+              "ok": true,
+              "items": 80,
+              "accepted": 70,
+              "error": ""
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.androidauthority.com/sitemap_index.xml"
+          ],
+          "sitemap_files_fetched": 0,
+          "sitemap_files_failed": 1,
+          "sitemap_errors": [
+            "https://www.androidauthority.com/sitemap_index.xml -> http_403"
+          ],
+          "urls_from_rss": 70,
+          "sitemap_urls_seen": 0,
+          "sitemap_urls_matched_filters": 0,
+          "candidate_urls_unique": 70,
+          "used_robots_fallback": false,
+          "planned_articles": 49
+        }
+      },
+      "rss_feeds_configured": 3,
+      "rss_feeds_ok": 3,
+      "sitemap_files_fetched": 25,
+      "candidate_urls_unique": 8779,
+      "required_candidates": 2857,
+      "verdict": "POSSIBLE",
+      "planned_shortfall": 0
+    },
+    "sports": {
+      "target": 2000,
+      "sources": {
+        "ESPN": {
+          "multi_category": false,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 0,
+          "rss_feeds_detail": [
+            {
+              "url": "https://www.espn.com/espn/rss/news",
+              "ok": false,
+              "items": 0,
+              "accepted": 0,
+              "error": "no_items"
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.espn.com/sitemap.xml"
+          ],
+          "sitemap_files_fetched": 1,
+          "sitemap_files_failed": 0,
+          "sitemap_errors": [],
+          "urls_from_rss": 0,
+          "sitemap_urls_seen": 0,
+          "sitemap_urls_matched_filters": 0,
+          "candidate_urls_unique": 0,
+          "used_robots_fallback": false,
+          "planned_articles": 0
+        },
+        "Sporting News": {
+          "multi_category": false,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 1,
+          "rss_feeds_detail": [
+            {
+              "url": "https://www.sportingnews.com/us/rss",
+              "ok": true,
+              "items": 20,
+              "accepted": 14,
+              "error": ""
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.sportingnews.com/sitemap.xml",
+            "https://www.sportingnews.com/en/sitemap.xml",
+            "https://www.sportingnews.com/en/news-sitemap.xml",
+            "https://www.sportingnews.com/br/sitemap.xml",
+            "https://www.sportingnews.com/br/news-sitemap.xml",
+            "https://www.sportingnews.com/mx/sitemap.xml",
+            "https://www.sportingnews.com/mx/news-sitemap.xml",
+            "https://www.sportingnews.com/us-es/sitemap.xml",
+            "https://www.sportingnews.com/us-es/news-sitemap.xml",
+            "https://www.sportingnews.com/in/sitemap.xml",
+            "https://www.sportingnews.com/in/news-sitemap.xml",
+            "https://www.sportingnews.com/jp/sitemap.xml",
+            "https://www.sportingnews.com/jp/news-sitemap.xml",
+            "https://www.sportingnews.com/th/sitemap.xml",
+            "https://www.sportingnews.com/th/news-sitemap.xml",
+            "https://www.sportingnews.com/ar/sitemap.xml",
+            "https://www.sportingnews.com/ar/news-sitemap.xml",
+            "https://www.sportingnews.com/es/sitemap.xml",
+            "https://www.sportingnews.com/es/news-sitemap.xml",
+            "https://www.sportingnews.com/us/sitemap.xml",
+            "https://www.sportingnews.com/us/news-sitemap.xml",
+            "https://www.sportingnews.com/au/sitemap.xml",
+            "https://www.sportingnews.com/au/news-sitemap.xml",
+            "https://www.sportingnews.com/uk/sitemap.xml",
+            "https://www.sportingnews.com/uk/news-sitemap.xml"
+          ],
+          "sitemap_files_fetched": 36,
+          "sitemap_files_failed": 1,
+          "sitemap_errors": [
+            "https://www.sportingnews.com/sitemap.xml -> http_404"
+          ],
+          "urls_from_rss": 14,
+          "sitemap_urls_seen": 104785,
+          "sitemap_urls_matched_filters": 19743,
+          "candidate_urls_unique": 19736,
+          "used_robots_fallback": true,
+          "planned_articles": 1000
+        },
+        "Sportskeeda": {
+          "multi_category": true,
+          "rss_feeds_configured": 0,
+          "rss_feeds_ok": 0,
+          "rss_feeds_detail": [],
+          "sitemap_roots": [
+            "https://www.sportskeeda.com/sitemap.xml"
+          ],
+          "sitemap_files_fetched": 8,
+          "sitemap_files_failed": 0,
+          "sitemap_errors": [],
+          "urls_from_rss": 0,
+          "sitemap_urls_seen": 59305,
+          "sitemap_urls_matched_filters": 19862,
+          "candidate_urls_unique": 19421,
+          "used_robots_fallback": false,
+          "planned_articles": 1000
+        }
+      },
+      "rss_feeds_configured": 2,
+      "rss_feeds_ok": 1,
+      "sitemap_files_fetched": 45,
+      "candidate_urls_unique": 39157,
+      "required_candidates": 2857,
+      "verdict": "POSSIBLE",
+      "planned_shortfall": 0
+    },
+    "health": {
+      "target": 2000,
+      "sources": {
+        "Medical News Today": {
+          "multi_category": false,
+          "rss_feeds_configured": 0,
+          "rss_feeds_ok": 0,
+          "rss_feeds_detail": [],
+          "sitemap_roots": [
+            "https://www.medicalnewstoday.com/sitemap.xml"
+          ],
+          "sitemap_files_fetched": 15,
+          "sitemap_files_failed": 0,
+          "sitemap_errors": [],
+          "urls_from_rss": 0,
+          "sitemap_urls_seen": 10950,
+          "sitemap_urls_matched_filters": 10843,
+          "candidate_urls_unique": 10779,
+          "used_robots_fallback": false,
+          "planned_articles": 666
+        },
+        "Fierce Healthcare": {
+          "multi_category": false,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 1,
+          "rss_feeds_detail": [
+            {
+              "url": "https://www.fiercehealthcare.com/rss/xml",
+              "ok": true,
+              "items": 25,
+              "accepted": 25,
+              "error": ""
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.fiercehealthcare.com/sitemap.xml"
+          ],
+          "sitemap_files_fetched": 13,
+          "sitemap_files_failed": 0,
+          "sitemap_errors": [],
+          "urls_from_rss": 25,
+          "sitemap_urls_seen": 24000,
+          "sitemap_urls_matched_filters": 23784,
+          "candidate_urls_unique": 23809,
+          "used_robots_fallback": false,
+          "planned_articles": 667
+        },
+        "Harvard Health Publishing": {
+          "multi_category": false,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 0,
+          "rss_feeds_detail": [
+            {
+              "url": "https://www.health.harvard.edu/blog/feed",
+              "ok": false,
+              "items": 0,
+              "accepted": 0,
+              "error": "http_404"
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.health.harvard.edu/sitemap_index.xml",
+            "https://www.harvardhealth.org/sitemap.xml"
+          ],
+          "sitemap_files_fetched": 3,
+          "sitemap_files_failed": 1,
+          "sitemap_errors": [
+            "https://www.health.harvard.edu/sitemap_index.xml -> http_404"
+          ],
+          "urls_from_rss": 0,
+          "sitemap_urls_seen": 14365,
+          "sitemap_urls_matched_filters": 12772,
+          "candidate_urls_unique": 12771,
+          "used_robots_fallback": true,
+          "planned_articles": 667
+        }
+      },
+      "rss_feeds_configured": 2,
+      "rss_feeds_ok": 1,
+      "sitemap_files_fetched": 31,
+      "candidate_urls_unique": 47359,
+      "required_candidates": 2857,
+      "verdict": "POSSIBLE",
+      "planned_shortfall": 0
+    },
+    "politics": {
+      "target": 2000,
+      "sources": {
+        "POLITICO": {
+          "multi_category": true,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 1,
+          "rss_feeds_detail": [
+            {
+              "url": "https://rss.politico.com/politics-news.xml",
+              "ok": true,
+              "items": 30,
+              "accepted": 14,
+              "error": ""
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.politico.com/sitemap/sitemap-index.xml"
+          ],
+          "sitemap_files_fetched": 0,
+          "sitemap_files_failed": 1,
+          "sitemap_errors": [
+            "https://www.politico.com/sitemap/sitemap-index.xml -> http_404"
+          ],
+          "urls_from_rss": 14,
+          "sitemap_urls_seen": 0,
+          "sitemap_urls_matched_filters": 0,
+          "candidate_urls_unique": 14,
+          "used_robots_fallback": false,
+          "planned_articles": 9
+        },
+        "National Review": {
+          "multi_category": true,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 1,
+          "rss_feeds_detail": [
+            {
+              "url": "https://www.nationalreview.com/feed/",
+              "ok": true,
+              "items": 20,
+              "accepted": 0,
+              "error": ""
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.nationalreview.com/sitemap_index.xml",
+            "https://www.nationalreview.com/sitemap.xml",
+            "https://www.nationalreview.com/news-sitemap.xml"
+          ],
+          "sitemap_files_fetched": 26,
+          "sitemap_files_failed": 1,
+          "sitemap_errors": [
+            "https://www.nationalreview.com/sitemap_index.xml -> http_404"
+          ],
+          "urls_from_rss": 0,
+          "sitemap_urls_seen": 18609,
+          "sitemap_urls_matched_filters": 8618,
+          "candidate_urls_unique": 8588,
+          "used_robots_fallback": true,
+          "planned_articles": 995
+        },
+        "Mother Jones": {
+          "multi_category": true,
+          "rss_feeds_configured": 1,
+          "rss_feeds_ok": 1,
+          "rss_feeds_detail": [
+            {
+              "url": "https://www.motherjones.com/feed/",
+              "ok": true,
+              "items": 10,
+              "accepted": 10,
+              "error": ""
+            }
+          ],
+          "sitemap_roots": [
+            "https://www.motherjones.com/sitemap.xml"
+          ],
+          "sitemap_files_fetched": 14,
+          "sitemap_files_failed": 0,
+          "sitemap_errors": [],
+          "urls_from_rss": 10,
+          "sitemap_urls_seen": 11031,
+          "sitemap_urls_matched_filters": 8109,
+          "candidate_urls_unique": 8113,
+          "used_robots_fallback": false,
+          "planned_articles": 996
+        }
+      },
+      "rss_feeds_configured": 3,
+      "rss_feeds_ok": 3,
+      "sitemap_files_fetched": 40,
+      "candidate_urls_unique": 16715,
+      "required_candidates": 2857,
+      "verdict": "POSSIBLE",
+      "planned_shortfall": 0
+    }
+  },
+  "collection": {
+    "technology": {
+      "target": 2000,
+      "collected": 2000,
+      "target_met": true,
+      "shortfall": 0,
+      "sources": {
+        "Ars Technica": {
+          "collected": 0,
+          "fetch_attempts_this_run": 10,
+          "fetched_via": {
+            "requests": 10
+          },
+          "failures_this_run": {
+            "http_405": 10
+          },
+          "avg_words": 0,
+          "with_author_pct": 0,
+          "with_published_time_pct": 0,
+          "with_description_pct": 0,
+          "oldest_article": "",
+          "newest_article": "",
+          "multi_category_source": true
+        },
+        "Tom's Hardware": {
+          "collected": 1930,
+          "fetch_attempts_this_run": 1953,
+          "fetched_via": {
+            "requests": 1953
+          },
+          "failures_this_run": {},
+          "avg_words": 794.8,
+          "with_author_pct": 100.0,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 100.0,
+          "oldest_article": "2025-07-05T15:03:35+00:00",
+          "newest_article": "2026-12-04T21:30:00+00:00",
+          "multi_category_source": false
+        },
+        "Android Authority": {
+          "collected": 70,
+          "fetch_attempts_this_run": 70,
+          "fetched_via": {
+            "requests": 70
+          },
+          "failures_this_run": {},
+          "avg_words": 519.7,
+          "with_author_pct": 100.0,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 100.0,
+          "oldest_article": "2026-12-02T21:55:26+00:00",
+          "newest_article": "2026-12-05T07:33:51+00:00",
+          "multi_category_source": false
+        }
+      }
+    },
+    "sports": {
+      "target": 2000,
+      "collected": 2000,
+      "target_met": true,
+      "shortfall": 0,
+      "sources": {
+        "ESPN": {
+          "collected": 0,
+          "fetch_attempts_this_run": 0,
+          "fetched_via": {},
+          "failures_this_run": {},
+          "avg_words": 0,
+          "with_author_pct": 0,
+          "with_published_time_pct": 0,
+          "with_description_pct": 0,
+          "oldest_article": "",
+          "newest_article": "",
+          "multi_category_source": false
+        },
+        "Sporting News": {
+          "collected": 1038,
+          "fetch_attempts_this_run": 1042,
+          "fetched_via": {
+            "requests": 1042
+          },
+          "failures_this_run": {
+            "http_404": 1
+          },
+          "avg_words": 674.9,
+          "with_author_pct": 100.0,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 99.6,
+          "oldest_article": "2026-09-12T09:45:32+00:00",
+          "newest_article": "2026-12-05T08:30:01+00:00",
+          "multi_category_source": false
+        },
+        "Sportskeeda": {
+          "collected": 962,
+          "fetch_attempts_this_run": 1042,
+          "fetched_via": {
+            "requests": 1042
+          },
+          "failures_this_run": {
+            "too_short": 69,
+            "http_404": 3
+          },
+          "avg_words": 606.1,
+          "with_author_pct": 75.7,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 100.0,
+          "oldest_article": "2024-09-23T08:13:43+00:00",
+          "newest_article": "2026-12-05T08:27:32+00:00",
+          "multi_category_source": true
+        }
+      }
+    },
+    "health": {
+      "target": 2000,
+      "collected": 2000,
+      "target_met": true,
+      "shortfall": 0,
+      "sources": {
+        "Medical News Today": {
+          "collected": 671,
+          "fetch_attempts_this_run": 673,
+          "fetched_via": {
+            "requests": 673
+          },
+          "failures_this_run": {},
+          "avg_words": 1121.3,
+          "with_author_pct": 97.6,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 99.4,
+          "oldest_article": "2016-11-30T15:00:00+00:00",
+          "newest_article": "2026-12-05T07:00:00+00:00",
+          "multi_category_source": false
+        },
+        "Fierce Healthcare": {
+          "collected": 666,
+          "fetch_attempts_this_run": 673,
+          "fetched_via": {
+            "requests": 673
+          },
+          "failures_this_run": {
+            "too_short": 5
+          },
+          "avg_words": 360.8,
+          "with_author_pct": 100.0,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 100.0,
+          "oldest_article": "2009-09-29T15:37:52+00:00",
+          "newest_article": "2026-12-04T23:47:26+00:00",
+          "multi_category_source": false
+        },
+        "Harvard Health Publishing": {
+          "collected": 663,
+          "fetch_attempts_this_run": 673,
+          "fetched_via": {
+            "requests": 673
+          },
+          "failures_this_run": {
+            "duplicate_content": 6,
+            "duplicate_url": 1,
+            "http_404": 1
+          },
+          "avg_words": 556.0,
+          "with_author_pct": 59.0,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 99.5,
+          "oldest_article": "2006-04-01T05:00:00+00:00",
+          "newest_article": "2026-11-03T16:35:44+00:00",
+          "multi_category_source": false
+        }
+      }
+    },
+    "politics": {
+      "target": 2000,
+      "collected": 2000,
+      "target_met": true,
+      "shortfall": 0,
+      "sources": {
+        "POLITICO": {
+          "collected": 6,
+          "fetch_attempts_this_run": 14,
+          "fetched_via": {
+            "playwright": 14
+          },
+          "failures_this_run": {
+            "too_short": 8
+          },
+          "avg_words": 220.7,
+          "with_author_pct": 100.0,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 100.0,
+          "oldest_article": "2026-11-19T23:14:00+00:00",
+          "newest_article": "2026-12-04T18:41:00+00:00",
+          "multi_category_source": true
+        },
+        "National Review": {
+          "collected": 996,
+          "fetch_attempts_this_run": 1001,
+          "fetched_via": {
+            "requests": 1001
+          },
+          "failures_this_run": {
+            "too_short": 1
+          },
+          "avg_words": 495.3,
+          "with_author_pct": 100.0,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 100.0,
+          "oldest_article": "2025-01-02T19:59:18+00:00",
+          "newest_article": "2026-12-04T21:40:40+00:00",
+          "multi_category_source": true
+        },
+        "Mother Jones": {
+          "collected": 998,
+          "fetch_attempts_this_run": 1001,
+          "fetched_via": {
+            "requests": 1001
+          },
+          "failures_this_run": {
+            "network_error": 1
+          },
+          "avg_words": 1177.2,
+          "with_author_pct": 100.0,
+          "with_published_time_pct": 100.0,
+          "with_description_pct": 100.0,
+          "oldest_article": "2006-08-09T06:43:22+00:00",
+          "newest_article": "2026-12-04T22:04:39+00:00",
+          "multi_category_source": true
+        }
+      }
+    }
+  },
+  "block_handling": {
+    "politico.com": {
+      "mode": "browser",
+      "blocked_responses": 3,
+      "browser_fetches_ok": 14
+    }
+  },
+  "files": {
+    "csv": "output\\articles.csv",
+    "json_report": "output\\collection_report.json",
+    "partial_jsonl": "output\\articles_partial.jsonl"
+  }
+}

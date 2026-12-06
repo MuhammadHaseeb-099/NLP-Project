@@ -1,0 +1,59 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Generated datasets
+Web Scraping/output/articles.csv
+Web Scraping/output/articles_partial.jsonl 
+Data Preprocesing/articles.csv
+Data Preprocesing/preprocessed_output/news_clean.csv
+
+Data Validation & Quality Assurance/news_clean.csv
+Data Validation & Quality Assurance/validation_output/news_accepted.csv
+Data Validation & Quality Assurance/validation_output/news_validation_all.csv
+
+Summarization/news_accepted.csv
+Summarization/summarized_Dataset/articles_with_summary.csv
+
+Feature Engineering/articles_with_summary.csv
+Feature Engineering/embeddings/
+
+Clustering/embeddings_merged.npy
+Clustering/embeddings_separate.npy
+Clustering/clustering_output_with_merged_embeddings/core_dataset.csv
+Clustering/clustering_output_with_separate_embeddings/core_dataset.csv
+Clustering/Labeled_dataset/core_dataset_labeled.csv
+
+# Model artifacts
+Model/core_dataset_labeled.csv
+Model/output/*.pt
+
+# Testing with new scraped data
+Testing Trained Model With New Scraped Data/Data Preprocesing/preprocessed_output/news_clean.csv
+Testing Trained Model With New Scraped Data/preprocessing/preprocessed_output/news_clean.csv
+Testing Trained Model With New Scraped Data/Model/*.pt
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp

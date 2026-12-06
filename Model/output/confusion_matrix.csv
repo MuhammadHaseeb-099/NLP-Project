@@ -1,0 +1,5 @@
+,pred_Health,pred_Politics,pred_Sport,pred_Technology
+true_Health,1376,9,1,9
+true_Politics,30,1557,4,10
+true_Sport,1,11,1311,16
+true_Technology,41,29,16,1567

@@ -1,0 +1,17 @@
+{
+  "rows": 8000,
+  "columns": 53,
+  "invalid_or_missing_urls": 0,
+  "missing_titles": 0,
+  "missing_publication_times": 0,
+  "missing_authors": 522,
+  "missing_content": 0,
+  "critical_rows": 0,
+  "rows_needing_review": 1,
+  "exact_duplicate_rows": 0,
+  "duplicate_url_rows": 0,
+  "duplicate_text_rows": 0,
+  "clean_rows": 8000,
+  "review_rows": 1,
+  "rejected_rows": 0
+}

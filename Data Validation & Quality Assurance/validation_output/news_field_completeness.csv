@@ -1,0 +1,11 @@
+﻿column,non_missing,missing,completeness_pct
+source_row_index,59999,0,100.0
+source,59999,0,100.0
+title_clean,59999,0,100.0
+author_clean,50403,9596,84.01
+content_clean,59999,0,100.0
+description_clean,57847,2152,96.41
+news_url_clean,59999,0,100.0
+domain,59999,0,100.0
+published_at_utc,59775,224,99.63
+published_at_utc_parsed,59775,224,99.63

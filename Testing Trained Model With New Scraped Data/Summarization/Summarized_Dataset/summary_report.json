@@ -1,0 +1,74 @@
+{
+  "model": "sshleifer/distilbart-cnn-12-6",
+  "chunk_tokens": 850,
+  "num_beams_last_session": 2,
+  "device_last_session": "Tesla T4",
+  "last_session_time": "00:28:31",
+  "rows_total": 7989,
+  "rows_with_content": 7989,
+  "rows_summarized": 7989,
+  "rows_missing_summary": 0,
+  "rows_empty_content": 0,
+  "coverage_percent": 100.0,
+  "summary_method_counts": {
+    "model": 7620,
+    "model_retry1": 232,
+    "model_accepted": 79,
+    "model_retry2": 53,
+    "fallback_lead": 5
+  },
+  "articles_by_chunk_count": {
+    "1 chunk": 4968,
+    "2 chunks": 2202,
+    "3 chunks": 472,
+    "4+ chunks": 342,
+    "unknown": 5
+  },
+  "valid_3_to_4_sentences_percent_all": 99.01,
+  "valid_3_to_4_sentences_percent_model_rows": 99.01,
+  "summary_words": {
+    "mean": 57.9,
+    "median": 57.0,
+    "min": 25,
+    "max": 102
+  },
+  "summary_sentences": {
+    "mean": 3.5,
+    "median": 4.0,
+    "min": 1,
+    "max": 4
+  },
+  "content_words": {
+    "mean": 734.8,
+    "median": 557.0,
+    "min": 84,
+    "max": 9494
+  },
+  "compression_ratio_model_rows": {
+    "mean": 0.125,
+    "median": 0.106
+  },
+  "avg_copied_sentence_share_percent": 2.3,
+  "samples": [
+    {
+      "content_preview": "Lakshya Sen captured his first title of 2026 as he breezed past defending champion Jonatan Christie in the final of Hylo Open on Sunday. This is Sen's first title since 2025 Australian Open. Though the Indian Olympian has been struggling for form sin...",
+      "summary": "Lakshya Sen beats Jonatan Christie 21-17, 21-10 in Hylo Open 2026 final . Sen took only 39 minutes to complete a dominant 21-18, 21/10 win over Christie . This is Sen's first title since 2025 Australian Open . PV Sindhu won the women's singles event, beating Line Kjaersfeldt in the final ."
+    },
+    {
+      "content_preview": "What is an abdominal aortic aneurysm? An abdominal aortic aneurysm is an abnormal swelling in the aorta. Smaller aneurysms rarely cause a problem, but over time they can enlarge, which increases the risk of rupture. This can be fatal. The aorta is th...",
+      "summary": "An abdominal aortic aneurysm is an abnormal swelling in the aorta . It is usually a balloon-like swelling that causes the wall of the the the aorts to bulge out . Most aorticsms are related to atherosclerosis, fatty deposits build up inside walls of blood vessels ."
+    },
+    {
+      "content_preview": "Workers assemble Rivian R1T vehicles at the company's manufacturing facility in Normal, Ill., June 21, 2024. Joel Angel Juarez/Reuters Tariffs levied against Canadian imports in 2025 decreased the flow of goods across the northern border without a co...",
+      "summary": "Tariffs against Canadian imports in 2025 decreased trade between the U.S. and Canada . Domestic manufacturing rose by a measly 0.4 percent . Michigan Republican Senate candidate Mike Rogers has hesitantly embraced the tariffs as a necessary step to create good middle-class jobs . The National Taxpayers Union Foundation estimates that the tariffs levied against ."
+    },
+    {
+      "content_preview": "Anecdotally, some people claim that the GM diet can help with weight loss. However, results may be temporary. There is limited research to support the potential benefits of the GM diet. Read on to learn more about the GM diet, including whether it wo...",
+      "summary": "The General Motors (GM) diet is a 7-day eating plan that focuses on different food groups each day . The main foods that the GM diet allows include fruits, vegetables, chicken, fish, and milk . The GM diet plan has several associated benefits and risks . People following the GM plan may not get enough of certain important food groups ."
+    },
+    {
+      "content_preview": "Tom's Hardware Verdict The iBuyPower Slate is a well-executed mid-range gaming desktop that pairs attractive styling, thoughtful extras, and strong RTX 5070-powered gaming performance. While its Ryzen 7 7700X3D isn't as capable in productivity worklo...",
+      "summary": "iBuyPower Slate has a 360mm liquid cooler and plenty of RGB lighting . The $1,999 Slate gaming desktop features a Ryzen 7 7700X3D processor, 32GB of dual-channel DDR5-5200 RAM, and a 1TB solid-state drive . The Slate is a standup performer for pure gamers ."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+﻿rule_id,severity,scope,row_index,field,message
+TEXT_003,WARNING,row,2708,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,3163,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,5544,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,5727,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,6797,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,11849,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,12226,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,12785,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,12957,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,13610,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,13612,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,13759,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,14207,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,14225,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,15038,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,16024,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,16043,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,16074,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,16093,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,17324,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,19154,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,22577,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,22886,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,23715,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,23978,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,24698,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,24699,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,26316,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,26381,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,26647,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,27778,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,27794,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,29836,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,32898,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,34157,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,34320,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,34460,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,34534,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,34743,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,34929,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,35091,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_003,WARNING,row,40355,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,41556,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,41904,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,42957,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,45314,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,54769,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,57885,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,57901,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,57955,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,57984,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58006,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,58039,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,58060,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58087,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58101,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,58148,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,58149,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58177,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58239,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58303,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58382,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58468,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58533,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58545,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58556,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58560,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58562,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58594,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58705,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58735,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58747,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58749,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58764,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58772,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,58813,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59003,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59068,title_clean,Title is shorter than 10 characters.
+TEXT_003,WARNING,row,59252,content_clean,"Content may be a block, CAPTCHA, or access-error response."
+TEXT_001,WARNING,row,59366,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59372,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59389,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59407,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59408,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59413,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59421,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59427,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59433,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59450,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59457,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59460,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59461,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59466,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59467,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59470,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59471,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59482,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59483,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59501,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59505,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59528,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59529,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59532,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59533,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59535,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59538,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59539,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59541,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59542,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59545,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59546,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59550,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59551,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59552,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59557,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59562,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59566,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59585,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59587,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59592,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59593,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59594,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59624,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59628,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59639,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59640,title_clean,Title is shorter than 10 characters.
+TEXT_001,WARNING,row,59714,title_clean,Title is shorter than 10 characters.
