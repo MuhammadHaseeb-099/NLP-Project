@@ -101,7 +101,7 @@ Clustering was used to check whether the articles naturally fall into groups tha
 > [!IMPORTANT]
 > **Use `clustering_pipeline_with_separate_embedding.ipynb`. Its results are the ones reported in this project.**
 >
-> `clustering_pipeline_with_merged_embeddings.ipynb` was an experiment only. In that notebook **ambiguous points were removed** from the data to see if it would improve the clusters, and it still gave weaker results. It is kept in the repository for reference and its results are **not** used anywhere in this README.
+> `clustering_pipeline_with_merged_embeddings.ipynb` was an experiment only. In that notebook **ambiguous points were removed** from the data to see if it would improve the results. It is kept in the repository for reference and its results are **not** used anywhere in this README.
 
 | | `clustering_pipeline_with_separate_embedding.ipynb` | `clustering_pipeline_with_merged_embeddings.ipynb` |
 |---|---|---|
