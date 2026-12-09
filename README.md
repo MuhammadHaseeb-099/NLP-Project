@@ -96,7 +96,7 @@ In the separate version, axis 1 follows the order of `TEXT_COLUMNS` (title, desc
 
 ## 5. Clustering
 
-Clustering was used to check whether the articles naturally fall into groups that match the four categories. Two notebooks exist in the repository for this stage, but **only one of them is the official pipeline**.
+Two notebooks exist in the repository for this stage, but **only one of them is the official pipeline**.
 
 > [!IMPORTANT]
 > **Use `clustering_pipeline_with_separate_embedding.ipynb`. Its results are the ones reported in this project.**
