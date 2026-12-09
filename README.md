@@ -96,13 +96,29 @@ In the separate version, axis 1 follows the order of `TEXT_COLUMNS` (title, desc
 
 ## 5. Clustering
 
-Clustering was used to check whether the articles naturally fall into groups that match the four categories.
+Clustering was used to check whether the articles naturally fall into groups that match the four categories. Two notebooks exist in the repository for this stage, but **only one of them is the official pipeline**.
+
+> [!IMPORTANT]
+> **Use `clustering_pipeline_with_separate_embedding.ipynb`. Its results are the ones reported in this project.**
+>
+> `clustering_pipeline_with_merged_embeddings.ipynb` was an experiment only. In that notebook **ambiguous points were removed** from the data to see if it would improve the clusters, and it still gave weaker results. It is kept in the repository for reference and its results are **not** used anywhere in this README.
+
+| | `clustering_pipeline_with_separate_embedding.ipynb` | `clustering_pipeline_with_merged_embeddings.ipynb` |
+|---|---|---|
+| Status | **Official pipeline** | Experiment only |
+| Embeddings | Separate (title, description and summary embedded on their own, with assigned weights) | Merged (title + description + summary joined into one text) |
+| Ambiguous points | **Not removed.** All articles are clustered | **Removed** for the experiment |
+| Result | Better cluster similarity and cluster separation | Weaker clustering result |
+| Used in this README | Yes | No |
+
+**What are ambiguous points?** These are articles that do not clearly belong to a single cluster. Removing them makes the clusters look cleaner, but it also hides the hard cases. The official pipeline keeps them in, so its results reflect the full dataset and not a filtered version of it.
+
+**Settings of the official pipeline**
 
 - Algorithm: **K-Means**
 - Choosing k: the **elbow method** and the **silhouette score** both pointed to **k = 4**.
-- Both embedding versions were tested.
-
-The **separate embeddings with assigned weights** performed better than the merged embeddings, judged by cluster similarity (how alike items inside a cluster are) and cluster separation (how far apart clusters are).
+- Embeddings: separate embeddings with assigned weights
+- Evaluation: cluster similarity (how alike items inside a cluster are) and cluster separation (how far apart clusters are)
 
 ## 6. Model training
 
